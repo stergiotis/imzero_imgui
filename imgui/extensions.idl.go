@@ -2,7 +2,7 @@
 
 package imgui
 
-import "github.com/stergiotis/boxer/public/imzero/dto"
+import "github.com/stergiotis/imzero_imgui/dto"
 
 func PushIsParagraphText(val dto.IsParagraphText) {
 	_ = `ImGui::PushIsParagraphText(static_cast<ImZeroFB::IsParagraphText>(val))`

@@ -2,7 +2,7 @@
 
 package implot
 
-import "github.com/stergiotis/boxer/public/imzero/imgui"
+import "github.com/stergiotis/imzero_imgui/imgui"
 
 type ImPlotPoint complex128
 

@@ -1,7 +1,7 @@
 package porteddemo
 
 import (
-	"github.com/stergiotis/boxer/public/imzero/implot"
+	"github.com/stergiotis/imzero_imgui/implot"
 )
 
 type barsstate struct {

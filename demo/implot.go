@@ -5,8 +5,8 @@ package demo
 import (
 	"math"
 
-	"github.com/stergiotis/boxer/public/imzero/implot"
-	"github.com/stergiotis/boxer/public/imzero/implot/porteddemo"
+	"github.com/stergiotis/imzero_imgui/implot"
+	"github.com/stergiotis/imzero_imgui/implot/porteddemo"
 )
 
 var values []float32

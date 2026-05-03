@@ -2,13 +2,13 @@
 // -- deactivated -- // //go:build fffi_idl_code
 
 package imcolortextedit
-import "github.com/stergiotis/boxer/public/imzero/imgui"
+import "github.com/stergiotis/imzero_imgui/imgui"
 
-import "github.com/stergiotis/boxer/public/fffi/runtime"
+import "github.com/stergiotis/imzero_imgui/fffi/runtime"
 /* ffiCompatibilityRecord diag={"features": {"noThrowTrue": false, "noThrowFalse": true}, "minId": 3000, "maxId": 3070, "hash": 23(h'9db2403a66fdc8a7b99c3ba86ccc1b04')} */
 const fffiCompatibilityRecord = "pGhmZWF0dXJlc6Jrbm9UaHJvd1RydWX0bG5vVGhyb3dGYWxzZfVlbWluSWQZC7hlbWF4SWQZC_5kaGFzaNdQnbJAOmb9yKe5nDuobMwbBA";
 
-// -- deactivated -- // import "github.com/stergiotis/boxer/public/imzero/imgui"
+// -- deactivated -- // import "github.com/stergiotis/imzero_imgui/imgui"
 
 func NewImColorEditorForeignPtr() (ptr ImColorEditorForeignPtr) {
 

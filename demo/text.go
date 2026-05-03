@@ -3,8 +3,8 @@
 package demo
 
 import (
-	"github.com/stergiotis/boxer/public/imzero/dto"
-	"github.com/stergiotis/boxer/public/imzero/imgui"
+	"github.com/stergiotis/imzero_imgui/dto"
+	"github.com/stergiotis/imzero_imgui/imgui"
 )
 
 func RenderTextDemo() {

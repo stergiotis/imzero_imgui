@@ -5,8 +5,8 @@ package gostats
 import (
 	"fmt"
 	"github.com/dustin/go-humanize"
-	"github.com/stergiotis/boxer/public/imzero/imgui"
-	"github.com/stergiotis/boxer/public/imzero/implot"
+	"github.com/stergiotis/imzero_imgui/imgui"
+	"github.com/stergiotis/imzero_imgui/implot"
 	"math"
 	"runtime"
 	"strings"

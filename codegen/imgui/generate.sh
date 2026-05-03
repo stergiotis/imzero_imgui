@@ -34,15 +34,15 @@ rm -f "$outfile"
 ./build.sh
 mkdir -p "$IMZERO_CPP_BINDING_DIR/imgui"
 ./main -logFormat console -logLevel debug generateFffiCode --idlBuildTag fffi_idl_code \
-	                --idlPackagePattern github.com/stergiotis/boxer/public/imzero/imgui \
+	                --idlPackagePattern github.com/stergiotis/imzero_imgui/imgui \
 	                --goOutputFile "$outfile" \
 	                --interfaceOutputFile "imgui.interface.out.cbor" \
 	                --noThrow \
-                  --goCodeProlog $'import "github.com/stergiotis/boxer/public/imzero/dto"\n' \
+                  --goCodeProlog $'import "github.com/stergiotis/imzero_imgui/dto"\n' \
 			            --runeCppType "ImWchar" \
 			            --cppOutputFile "$IMZERO_CPP_BINDING_DIR/imgui/dispatch.h"
 cd "$here"
-rm -f ../../../public/imzero/imgui/*.out.go
-rm -f ../../../public/imzero/imgui/*.out.idl.go
-mv -v ./*.out.go ../../../public/imzero/imgui/ || true
-mv -v ./*.out.idl.go ../../../public/imzero/imgui/ || true
+rm -f ../../imgui/*.out.go
+rm -f ../../imgui/*.out.idl.go
+mv -v ./*.out.go ../../imgui/ || true
+mv -v ./*.out.idl.go ../../imgui/ || true

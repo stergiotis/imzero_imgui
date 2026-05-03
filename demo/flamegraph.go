@@ -2,7 +2,7 @@
 
 package demo
 
-import "github.com/stergiotis/boxer/public/imzero/imgui"
+import "github.com/stergiotis/imzero_imgui/imgui"
 
 func MakeFlameGraphDemo() func() {
 	starts := []float32{0.0, 0.2, 0.8, 0.1}

@@ -4,8 +4,8 @@ package widget
 
 import (
 	"fmt"
-	"github.com/stergiotis/boxer/public/imzero/imgui"
-	"github.com/stergiotis/boxer/public/imzero/nerdfont"
+	"github.com/stergiotis/imzero_imgui/imgui"
+	"github.com/stergiotis/imzero_imgui/nerdfont"
 	"github.com/stergiotis/boxer/public/logical"
 )
 

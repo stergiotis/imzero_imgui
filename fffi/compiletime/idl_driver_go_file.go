@@ -10,7 +10,7 @@ import (
 	"github.com/rs/zerolog/log"
 	"golang.org/x/tools/go/packages"
 
-	"github.com/stergiotis/boxer/public/fffi/runtime"
+	"github.com/stergiotis/imzero_imgui/fffi/runtime"
 	"github.com/stergiotis/boxer/public/observability/eh/eb"
 )
 

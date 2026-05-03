@@ -3,7 +3,7 @@ package implot
 import (
 	"github.com/rs/zerolog/log"
 
-	"github.com/stergiotis/boxer/public/fffi/runtime"
+	"github.com/stergiotis/imzero_imgui/fffi/runtime"
 )
 
 type ImPlot struct {

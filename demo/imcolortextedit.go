@@ -2,7 +2,7 @@
 
 package demo
 
-import "github.com/stergiotis/boxer/public/imzero/imcolortextedit/demo"
+import "github.com/stergiotis/imzero_imgui/imcolortextedit/demo"
 
 func MakeRenderImColorTextDemo() func() {
 	return demo.MakeColorTextEditDemo()

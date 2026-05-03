@@ -8,12 +8,12 @@ import (
 	"github.com/urfave/cli/v2"
 
 	"github.com/stergiotis/boxer/public/config"
-	"github.com/stergiotis/boxer/public/fffi/runtime"
-	"github.com/stergiotis/boxer/public/imzero/application"
-	"github.com/stergiotis/boxer/public/imzero/imcolortextedit"
-	"github.com/stergiotis/boxer/public/imzero/imgui"
-	"github.com/stergiotis/boxer/public/imzero/implot"
-	"github.com/stergiotis/boxer/public/imzero/widgets/gostats"
+	"github.com/stergiotis/imzero_imgui/fffi/runtime"
+	"github.com/stergiotis/imzero_imgui/application"
+	"github.com/stergiotis/imzero_imgui/imcolortextedit"
+	"github.com/stergiotis/imzero_imgui/imgui"
+	"github.com/stergiotis/imzero_imgui/implot"
+	"github.com/stergiotis/imzero_imgui/widgets/gostats"
 	"github.com/stergiotis/boxer/public/observability/eh"
 	"github.com/stergiotis/boxer/public/observability/eh/eb"
 )

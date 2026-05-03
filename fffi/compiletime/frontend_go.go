@@ -264,7 +264,7 @@ const additionalImports = `
 `
 
 const defaultImports = `
-import "github.com/stergiotis/boxer/public/fffi/runtime"
+import "github.com/stergiotis/imzero_imgui/fffi/runtime"
 `
 
 func (inst *CodeTransformerFrontendGo) Emit(out io.Writer, preamble []byte) (n int, err error) {

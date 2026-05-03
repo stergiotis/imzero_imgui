@@ -2,7 +2,7 @@
 
 package demo
 
-import "github.com/stergiotis/boxer/public/imzero/imgui"
+import "github.com/stergiotis/imzero_imgui/imgui"
 
 func RenderPieMenuDemo() {
 	if imgui.IsWindowHovered() && imgui.IsMouseClickedV(1, false) {

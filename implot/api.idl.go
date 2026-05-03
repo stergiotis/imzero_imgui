@@ -2,7 +2,7 @@
 
 package implot
 
-import . "github.com/stergiotis/boxer/public/imzero/imgui"
+import . "github.com/stergiotis/imzero_imgui/imgui"
 
 func GetLocationPos(outer_rect ImRect, inner_size ImVec2, loc ImPlotLocation, pad ImVec2) (r ImVec2) {
 	_ = `auto r = ImPlot::GetLocationPos(ImRect(outer_rect[0],outer_rect[1],outer_rect[2],outer_rect[3]), inner_size, loc, pad)`

@@ -10,7 +10,7 @@ import (
 	"math"
 
 	cbor2 "github.com/fxamacker/cbor/v2"
-	"github.com/stergiotis/boxer/public/fffi/runtime"
+	"github.com/stergiotis/imzero_imgui/fffi/runtime"
 	"github.com/stergiotis/boxer/public/observability/eh"
 	"github.com/stergiotis/boxer/public/semistructured/cbor"
 	"lukechampine.com/blake3"

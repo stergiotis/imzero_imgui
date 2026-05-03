@@ -1,6 +1,6 @@
 #!/bin/bash
 set -e
-spinner_dir="../../../../../contrib/imgui_imspinner"
+spinner_dir="../../../../contrib/imgui_imspinner"
 package="imgui"
 dest_dir=".."
 

@@ -2,7 +2,7 @@
 
 package imgui
 
-import "github.com/stergiotis/boxer/public/fffi/runtime"
+import "github.com/stergiotis/imzero_imgui/fffi/runtime"
 
 type ImCoolBarFlags int
 

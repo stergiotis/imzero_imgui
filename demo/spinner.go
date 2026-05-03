@@ -2,7 +2,7 @@
 
 package demo
 
-import "github.com/stergiotis/boxer/public/imzero/imgui"
+import "github.com/stergiotis/imzero_imgui/imgui"
 
 func MakeRenderSpinnerDemo() func() {
 	color := imgui.Color32U8(255, 0, 0, 255)

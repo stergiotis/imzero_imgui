@@ -1,8 +1,8 @@
 package porteddemo
 
 import (
-	"github.com/stergiotis/boxer/public/imzero/imgui"
-	"github.com/stergiotis/boxer/public/imzero/implot"
+	"github.com/stergiotis/imzero_imgui/imgui"
+	"github.com/stergiotis/imzero_imgui/implot"
 )
 
 func MakeMarkersAndTextDemo() (r Demofunc) {

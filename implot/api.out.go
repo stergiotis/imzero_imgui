@@ -2,13 +2,13 @@
 // -- deactivated -- // //go:build fffi_idl_code
 
 package implot
-import "github.com/stergiotis/boxer/public/imzero/imgui"
+import "github.com/stergiotis/imzero_imgui/imgui"
 
-import "github.com/stergiotis/boxer/public/fffi/runtime"
+import "github.com/stergiotis/imzero_imgui/fffi/runtime"
 /* ffiCompatibilityRecord diag={"features": {"noThrowTrue": false, "noThrowFalse": true}, "minId": 2000, "maxId": 2564, "hash": 23(h'1c6fa094f5d9487b6c838d2468248ea7')} */
 const fffiCompatibilityRecord = "pGhmZWF0dXJlc6Jrbm9UaHJvd1RydWX0bG5vVGhyb3dGYWxzZfVlbWluSWQZB9BlbWF4SWQZCgRkaGFzaNdQHG-glPXZSHtsg40kaCSOpw";
 
-// -- deactivated -- // import . "github.com/stergiotis/boxer/public/imzero/imgui"
+// -- deactivated -- // import . "github.com/stergiotis/imzero_imgui/imgui"
 
 func GetLocationPos(outer_rect imgui.ImRect, inner_size imgui.ImVec2, loc ImPlotLocation, pad imgui.ImVec2) (r imgui.ImVec2) {
 
@@ -86,7 +86,7 @@ func AnnotationText(x float64, y float64, col imgui.ImVec4, pix_offset imgui.ImV
 // -- deactivated -- // //go:build fffi_idl_code
 // -- deactivated -- // package implot
 
-// -- deactivated -- // import . "github.com/stergiotis/boxer/public/imzero/imgui"
+// -- deactivated -- // import . "github.com/stergiotis/imzero_imgui/imgui"
 
 var _ = imgui.ImVec2(0)
 
@@ -492,7 +492,7 @@ const (
 // -- deactivated -- // //go:build fffi_idl_code
 // -- deactivated -- // package implot
 
-// -- deactivated -- // import . "github.com/stergiotis/boxer/public/imzero/imgui"
+// -- deactivated -- // import . "github.com/stergiotis/imzero_imgui/imgui"
 
 var _ = imgui.ImVec2(0)
 

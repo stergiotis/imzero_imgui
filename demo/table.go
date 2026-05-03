@@ -10,7 +10,7 @@ import (
 
 	"github.com/stergiotis/boxer/public/logical"
 
-	"github.com/stergiotis/boxer/public/imzero/imgui"
+	"github.com/stergiotis/imzero_imgui/imgui"
 )
 
 func RenderSimpleTable() {

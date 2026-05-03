@@ -1,5 +1,5 @@
 #!/bin/bash
-imgui_dir="../../../../../contrib/imgui"
+imgui_dir="../../../../contrib/imgui"
 package="imgui"
 dest_dir=".."
 

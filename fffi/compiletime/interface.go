@@ -5,7 +5,7 @@ import (
 	"go/token"
 	"io"
 
-	"github.com/stergiotis/boxer/public/fffi/runtime"
+	"github.com/stergiotis/imzero_imgui/fffi/runtime"
 )
 
 type Emitter interface {

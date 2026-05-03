@@ -6,9 +6,9 @@ import (
 
 	"github.com/rs/zerolog/log"
 	"github.com/stergiotis/boxer/public/dev"
-	"github.com/stergiotis/boxer/public/fffi/compiletime"
-	"github.com/stergiotis/boxer/public/imzero/demo"
-	"github.com/stergiotis/boxer/public/imzero/nerdfont/generator"
+	"github.com/stergiotis/imzero_imgui/fffi/compiletime"
+	"github.com/stergiotis/imzero_imgui/demo"
+	"github.com/stergiotis/imzero_imgui/nerdfont/generator"
 	"github.com/stergiotis/boxer/public/observability"
 	"github.com/stergiotis/boxer/public/observability/coverage"
 	"github.com/stergiotis/boxer/public/observability/logging"

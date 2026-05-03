@@ -6,7 +6,7 @@ import (
 	"github.com/rs/zerolog/log"
 	cli "github.com/urfave/cli/v2"
 
-	"github.com/stergiotis/boxer/public/imzero/application"
+	"github.com/stergiotis/imzero_imgui/application"
 )
 
 func NewCommand() *cli.Command {
