@@ -43,4 +43,4 @@ Alpha, incomplete test coverage, unstable, API may still change heavily.
 Currently, no third-party contributions are accepted.
 
 ## License
-The MIT License (MIT) 2023-2026 — [Panos Stergiotis](https://github.com/stergiotis/). See [LICENSE](LICENSE) for the full license text. [NOTICE](NOTICE) carries the project's attribution.
+The MIT License (MIT) 2023-2026 — [Panos Stergiotis](https://github.com/stergiotis/). See [LICENSE](LICENSE) for the full license text.
